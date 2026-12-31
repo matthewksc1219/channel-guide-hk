@@ -1,0 +1,648 @@
+<!doctype html>
+<html lang="zh-Hant-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>頻道總覽 Channel Guide HK｜一個入口，搵到適合你嘅廣東話節目</title>
+<meta name="description" content="廣東話免費節目總覽：廣東話新聞、AI 教學、親子故事、長者生活、睡前故事同信仰靈修，一個入口搵晒，日日有新節目，附 YouTube 訂閱同網站入口。">
+<meta name="keywords" content="廣東話新聞,AI教學,親子,長者,睡前故事,廣東話節目,香港YouTube頻道">
+<link rel="canonical" href="https://matthewksc1219.github.io/channel-guide-hk/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://matthewksc1219.github.io/channel-guide-hk/">
+<meta property="og:title" content="頻道總覽 Channel Guide HK">
+<meta property="og:description" content="一個入口，搵到適合你嘅廣東話節目——新聞、科技、親子、故事、樂齡同信仰頻道總覽。">
+<meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f7f5ee; --bg2:#e9f3ef; --card:#ffffff; --ink:#1e2e3a; --muted:#4c6172;
+  --line:#d9e6df; --gold:#e9a23b; --gold-dark:#a96f14; --deep:#0f4c4c;
+  --primary:#0f4c4c; --primary2:#166a63; --primary-text:#0f4c4c;
+  --yt:#0f4c4c; --web:#0f4c4c; --chip:#e8f2ee;
+  --shadow:0 8px 24px rgba(15,76,76,.10);
+  --fs:17px;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0e1b1e;--bg2:#12262a;--card:#182e33;--ink:#eef5f1;--muted:#bcd0c8;--line:#2e4c50;--gold:#e9a23b;--gold-dark:#f2bc66;--deep:#eef5f1;--primary:#17706a;--primary2:#1d857c;--primary-text:#6fd0c0;--yt:#17706a;--web:#6fd0c0;--chip:#1d3a3a;--shadow:0 8px 24px rgba(0,0,0,.4)}
+}
+*{box-sizing:border-box}
+html{font-size:var(--fs)}
+body{margin:0;font-family:"PingFang HK","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif;background:linear-gradient(180deg,var(--bg2),var(--bg) 340px);color:var(--ink);line-height:1.55;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+button{font:inherit;cursor:pointer}
+a{-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:8px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px 48px}
+
+/* hero */
+.hero{border-radius:0 0 20px 20px;background:linear-gradient(120deg,#f6a93b,#d96f06);color:#fff;padding:16px 18px 14px}
+.hero-in{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.hero-txt{flex:1 1 240px;min-width:0}
+.hero h1{margin:0;font-size:1.55rem;line-height:1.2;white-space:nowrap;text-shadow:0 1px 6px rgba(120,53,0,.3)}
+.hero .slogan{margin:3px 0 0;font-size:1rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hero-links{display:flex;flex-wrap:nowrap;gap:8px}
+.hero-links a,.hero-links button{display:inline-flex;align-items:center;gap:5px;min-height:42px;padding:7px 14px;border-radius:999px;border:0;background:rgba(255,255,255,.96);color:#8a4b00;font-weight:700;text-decoration:none;font-size:.95rem;white-space:nowrap;box-shadow:0 3px 10px rgba(120,53,0,.22)}
+.hero-links a:active,.hero-links button:active{transform:scale(.98)}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));background:var(--deep);color:var(--bg);font-weight:700;padding:11px 20px;border-radius:999px;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s;z-index:50}
+.toast.show{opacity:1}
+.hero-txt{display:flex;align-items:center;gap:11px}
+.mascot{flex:none;width:46px;height:46px;filter:drop-shadow(0 4px 8px rgba(120,53,0,.3))}
+section{scroll-margin-top:196px}
+body{padding-bottom:calc(84px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.bottomnav{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;background:var(--card);border-top:1.5px solid var(--line);box-shadow:0 -6px 20px rgba(146,90,10,.12);padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+.bottomnav button{flex:1;min-height:60px;border:0;background:none;color:var(--muted);font-weight:700;font-size:.92rem;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:7px 2px}
+.bottomnav button svg{width:23px;height:23px}
+.bottomnav button[aria-current="true"]{color:var(--web)}
+body[data-mode="general"] #sec-sub,body[data-mode="general"] .meta.prog{display:none}
+.a2hs{margin-top:14px}
+.hero-cta{display:flex;gap:8px;flex-wrap:nowrap}
+.hero-cta button{min-height:46px;padding:9px 18px;border-radius:999px;border:2px solid #fff;font-weight:800;font-size:1rem;white-space:nowrap}
+.hero-cta .primary{background:#fff;color:#8a4b00}
+.hero-cta .ghost{background:transparent;color:#fff}
+.pick-label{margin:12px 2px 0;font-weight:800;font-size:1.05rem}
+.rec{display:none;margin-top:10px;background:var(--chip);border:1.5px solid var(--line);border-radius:16px;padding:12px 14px;color:var(--ink)}
+.rec.show{display:block}
+.today-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:14px}
+@media(min-width:760px){.today-grid{grid-template-columns:repeat(3,1fr)}}
+.slot{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:11px 13px;box-shadow:var(--shadow)}
+.slot .tm{font-weight:800;font-size:1.1rem;color:var(--web)}
+.slot .nm{color:var(--muted);font-size:.94rem}
+.slot.next{border-color:var(--gold);background:var(--chip)}
+.slot .nx{display:none;font-size:.8rem;font-weight:800;color:var(--web)}
+.slot.next .nx{display:inline-block}
+.share-row{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}
+.share-row a,.share-row button{flex:1 1 130px;min-height:50px;display:inline-flex;align-items:center;justify-content:center;padding:10px 12px;border-radius:15px;font-weight:800;font-size:1rem;text-decoration:none;border:2px solid var(--line);background:var(--card);color:var(--ink)}
+.btn.latest{background:none;border-color:var(--yt);color:var(--yt)}
+@media(max-width:639px){.hero-links{display:none}.count{display:none}.sec-note{display:none}.pick-label{margin-top:9px;font-size:1rem}.filters button{min-height:38px}.seg button{min-height:40px}.search{min-height:46px}.sec-head h2{font-size:1.25rem}.card .body{padding:14px;gap:8px}.badge-ic{width:46px;height:46px;border-radius:14px}.hero-cta{flex:1 1 100%}.hero-cta button{flex:1;padding:9px 8px}.hero-links{flex:1 1 100%}.hero-links a,.hero-links button{flex:1;justify-content:center}}
+
+/* toolbar */
+.toolbar{position:sticky;top:0;z-index:20;background:var(--bg);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);padding:14px 0 10px;margin-top:6px}
+.searchrow{display:flex;gap:10px;flex-wrap:wrap}
+.search{flex:1 1 220px;display:flex;align-items:center;gap:8px;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:0 14px;min-height:52px}
+.search svg{flex:none;color:var(--muted)}
+.search input{flex:1;border:0;background:none;color:var(--ink);font:inherit;font-size:1.05rem;min-width:0;outline:none}
+.seg{display:flex;background:var(--card);border:2px solid var(--line);border-radius:16px;overflow:hidden}
+.seg button{min-height:52px;padding:8px 16px;border:0;background:none;color:var(--muted);font-weight:700;font-size:1rem}
+.seg button[aria-pressed="true"]{background:var(--primary);color:#fff}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.filters button{min-height:46px;padding:8px 18px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);font-weight:700;font-size:1rem}
+.filters button[aria-pressed="true"]{background:var(--deep);color:var(--bg);border-color:var(--deep)}
+.count{margin:10px 2px 0;color:var(--muted);font-size:.92rem}
+
+/* sections */
+section{margin-top:30px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.sec-head h2{margin:0;font-size:1.45rem}
+.sec-head .tag{font-size:.85rem;font-weight:800;padding:4px 12px;border-radius:999px;background:var(--chip);color:var(--web);border:1.5px solid var(--line)}
+.sec-note{margin:6px 0 0;color:var(--muted)}
+.grid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:16px}
+@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1024px){.grid{grid-template-columns:1fr 1fr 1fr}.hero h1{font-size:2.4rem}}
+
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:22px;box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column}
+.card .bar{height:10px;background:var(--c)}
+.card .body{padding:18px 18px 16px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card .top{display:flex;gap:14px;align-items:flex-start}
+.badge-ic{flex:none;width:56px;height:56px;border-radius:18px;background:var(--c);color:#fff;display:grid;place-items:center}
+.badge-ic svg{width:30px;height:30px}
+.card h3{margin:0;font-size:1.22rem;line-height:1.3}
+.handle{color:var(--muted);font-size:.9rem;word-break:break-all}
+.status{display:inline-block;margin-top:4px;font-size:.82rem;font-weight:800;padding:3px 10px;border-radius:999px;background:var(--chip);color:var(--web)}
+.pos{margin:0;font-size:1.02rem;font-weight:600}
+.meta{margin:0;color:var(--muted);font-size:.95rem}
+.meta b{color:var(--ink)}
+.btns{margin-top:auto;display:flex;flex-direction:column;gap:9px;padding-top:6px}
+.btn{display:flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:10px 16px;border-radius:15px;font-weight:800;font-size:1.05rem;text-decoration:none;border:2px solid transparent}
+.btn svg{width:22px;height:22px;flex:none}
+.btn.yt{background:var(--yt);color:#fff}
+.btn.web{background:none;border-color:var(--gold);color:var(--web)}
+.btn.ig{background:none;border-color:#d62976;color:#c2185b}
+@media (prefers-color-scheme:dark){.btn.ig{color:#f48fb1;border-color:#ad1457}}
+.btnrow{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.btnrow .btn{font-size:.98rem;padding:10px 8px}
+.btnrow>*:only-child{grid-column:1/-1}
+.chip-off{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:15px;border:2px dashed var(--line);color:var(--muted);font-weight:700;font-size:.98rem;padding:10px 8px;text-align:center}
+.empty{display:none;text-align:center;color:var(--muted);padding:36px 16px;font-size:1.05rem}
+
+/* subscribe list */
+.sub-box{background:var(--card);border:1.5px solid var(--line);border-radius:22px;box-shadow:var(--shadow);padding:20px 18px;margin-top:16px}
+.sub-box p{margin:0 0 14px;color:var(--muted)}
+.sub-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.sub-list li{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.sub-list .no{flex:none;width:34px;height:34px;border-radius:50%;background:var(--chip);color:var(--web);font-weight:800;display:grid;place-items:center}
+.sub-list .nm{flex:1 1 180px;font-weight:700}
+.sub-list .nm small{display:block;color:var(--muted);font-weight:500}
+.sub-list a{white-space:nowrap;flex:none;min-height:48px;display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border-radius:13px;background:var(--yt);color:#fff;font-weight:800;text-decoration:none}
+.sub-list a.opened{background:#2e7d32}
+.disc-box{background:var(--chip);border:1.5px solid var(--line);border-radius:22px;padding:18px;margin-top:16px}
+.disc-box ul{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:7px;color:var(--muted)}
+footer{margin-top:40px;text-align:center;color:var(--muted);font-size:.92rem;line-height:1.7}
+@media(max-width:639px){
+ .hero{padding:13px 16px 12px;border-radius:0 0 18px 18px}
+ .hero-in{gap:9px}
+ .hero h1{font-size:1.4rem}
+ .hero .slogan{font-size:.95rem}
+ .hero-links a,.hero-links button{min-height:40px;padding:6px 12px;font-size:.9rem}
+ .toolbar{padding:10px 0 6px;margin-top:0}
+ .searchrow{gap:8px}
+ .search{flex:1 1 100%;min-height:48px}
+ .seg{flex:1}
+ .seg button{flex:1;min-height:42px;padding:6px 4px;font-size:.92rem}
+ .filters{margin-top:8px;gap:7px}
+ .filters button{min-height:40px;padding:6px 13px;font-size:.95rem}
+ .count{margin-top:7px}
+ section{margin-top:16px}
+ .grid{margin-top:12px}
+}
+@media(min-width:1024px){.hero h1{font-size:1.8rem}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* ===== 深海綠＋暖金配色 + 手機重排 (2026-12-31) ===== */
+body{background:linear-gradient(180deg,var(--bg2),var(--bg) 300px)}
+.hero{position:relative;background:linear-gradient(115deg,#0b3d3d,#0f4c4c 55%,#166a63);color:#fff}
+.hero h1{text-shadow:none}
+.hero-links a,.hero-links button{color:#0f4c4c;box-shadow:0 3px 10px rgba(4,40,40,.25)}
+.mascot{filter:drop-shadow(0 3px 7px rgba(0,0,0,.28))}
+:focus-visible{outline-color:var(--gold-dark)}
+.toast{background:var(--primary);color:#fff}
+.seg button[aria-pressed="true"]{background:var(--primary);color:#fff}
+.filters button[aria-pressed="true"]{background:var(--chip);color:var(--primary-text);border-color:var(--gold);box-shadow:inset 0 0 0 1px var(--gold)}
+.sec-head h2{color:var(--primary-text)}
+.sec-head .tag{background:var(--chip);color:var(--primary-text);border-color:var(--gold)}
+.status{background:var(--chip);color:var(--primary-text)}
+.btn.yt{background:var(--primary);color:#fff}
+.btn.latest{border-color:var(--primary);color:var(--primary-text)}
+.btn.web{border-color:var(--primary);color:var(--primary-text)}
+.btn.ig{border-color:#c98aa6;color:#a63d68}
+@media (prefers-color-scheme:dark){.btn.ig{color:#eda9c6;border-color:#8a5570}.btn.latest,.btn.web{border-color:var(--primary-text)}}
+.sub-list a{background:var(--primary)}
+.sub-list a.opened{background:#2e7d5b}
+.sub-list .no{background:var(--chip);color:var(--primary-text)}
+.slot .tm{color:var(--primary-text)}
+.slot.next{border-color:var(--gold);background:var(--chip)}
+.slot .nx{color:var(--gold-dark)}
+.rec{background:var(--chip)}
+.disc-box{background:var(--chip)}
+.bottomnav button[aria-current="true"]{color:var(--primary-text)}
+.pick-label{color:var(--primary-text)}
+section{scroll-margin-top:150px}
+body.sub-open #sec-sub{display:block}
+
+/* settings button + panel */
+.hero-in{flex-wrap:nowrap}
+.hero-txt{min-width:0}
+.hero-txt>div{min-width:0}
+.settings-btn{flex:none;margin-left:auto;display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:8px 15px;border-radius:999px;border:0;background:rgba(255,255,255,.96);color:#0f4c4c;font-weight:800;font-size:.95rem;white-space:nowrap;box-shadow:0 3px 10px rgba(4,40,40,.25)}
+.settings-btn:active{transform:scale(.98)}
+.settings-panel{position:absolute;top:calc(100% + 8px);right:12px;z-index:70;width:min(340px,calc(100vw - 24px));background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:18px;box-shadow:0 18px 44px rgba(10,50,50,.28);padding:14px}
+.settings-panel[hidden]{display:none}
+.set-row{display:grid;grid-template-columns:52px 1fr;align-items:center;gap:10px}
+.set-row+.set-row{margin-top:11px}
+.set-row>span{font-weight:800;font-size:.95rem;color:var(--muted);white-space:nowrap}
+.settings-panel .seg{border-radius:13px}
+.settings-panel .seg button{flex:1;min-height:42px;padding:7px 6px;font-size:.95rem;white-space:nowrap}
+
+/* card detail fold (desktop: always open, no button) */
+.namewrap{flex:1;min-width:0}
+.subline{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:3px}
+.subline .status{margin-top:0}
+.detail-btn{display:none}
+.more{display:block}
+body[data-mode="general"] .meta.prog{display:block}
+
+/* ===== mobile: one-line top, single-row chips, compact cards ===== */
+@media(max-width:639px){
+  .wrap{padding:0 12px 40px}
+  .hero{padding:10px 14px;border-radius:0 0 16px 16px}
+  .hero-in{gap:9px;align-items:center}
+  .mascot{width:38px;height:38px}
+  .hero-txt{gap:9px;flex:1 1 auto}
+  .hero h1{font-size:1.18rem;line-height:1.15}
+  .hero .slogan{font-size:.82rem;margin-top:1px}
+  .hero-links{display:none}
+  .settings-btn{min-height:40px;padding:7px 13px;font-size:.92rem}
+  .toolbar{padding:8px 0 7px;margin-top:0}
+  .search{min-height:44px;border-radius:13px;padding:0 12px}
+  .search input{font-size:16px}
+  .pick-row{display:flex;align-items:center;gap:8px;margin-top:8px}
+  .pick-label{flex:none;margin:0;font-size:.92rem;white-space:nowrap}
+  .filters{flex:1;min-width:0;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;margin-top:0;gap:7px;padding:2px 2px 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .filters::-webkit-scrollbar{display:none}
+  .filters button{flex:none;white-space:nowrap;min-height:38px;padding:6px 14px;font-size:.95rem}
+  .rec{margin-top:7px;padding:9px 12px;font-size:.92rem;border-radius:13px}
+  section{margin-top:13px;scroll-margin-top:112px}
+  .sec-head{gap:8px}
+  .sec-head h2{font-size:1.16rem}
+  .sec-head .tag{font-size:.78rem;padding:3px 10px}
+  .grid{margin-top:10px;gap:12px}
+  .card{border-radius:17px}
+  .card .bar{height:6px}
+  .card .body{padding:12px 13px;gap:7px}
+  .card .top{gap:10px;align-items:center}
+  .badge-ic{width:40px;height:40px;border-radius:12px}
+  .badge-ic svg{width:22px;height:22px}
+  .card h3{font-size:1.04rem;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .handle{font-size:.76rem;white-space:nowrap}
+  .subline{flex-wrap:wrap;gap:4px 7px;margin-top:2px}
+  .status{font-size:.72rem;padding:2px 7px;white-space:nowrap;flex:none}
+  .detail-btn{display:inline-flex;flex:none;align-items:center;min-height:36px;padding:5px 10px;border-radius:999px;border:1.5px solid var(--line);background:var(--chip);color:var(--primary-text);font-weight:800;font-size:.86rem;white-space:nowrap}
+  body[data-mode="advanced"] .detail-btn{display:none}
+  .pos{font-size:.95rem;line-height:1.4;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+  .card.open .pos{-webkit-line-clamp:unset}
+  .more{display:none}
+  .card.open .more{display:block}
+  body[data-mode="advanced"] .more{display:block}
+  .meta{font-size:.9rem}
+  .more .meta+.meta{margin-top:4px}
+  .btns{gap:8px;padding-top:2px}
+  .btn{min-height:44px;padding:8px 10px;border-radius:12px;font-size:.98rem}
+  .btn svg{width:20px;height:20px}
+  .chip-off{min-height:44px;border-radius:12px;font-size:.92rem;padding:8px}
+  .today-grid{gap:8px;margin-top:10px}
+  .slot{padding:9px 11px;border-radius:13px}
+  .bottomnav button{min-height:52px;font-size:.8rem;padding:4px 2px;gap:1px}
+  .bottomnav button svg{width:20px;height:20px}
+  body{padding-bottom:calc(62px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .toast{bottom:calc(70px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+}
+@media(min-width:640px){
+  .pick-row{display:block}
+  .hero{padding:20px 22px 18px}
+  .mascot{width:54px;height:54px}
+}
+</style>
+</head>
+<body data-mode="general">
+<header class="hero">
+  <div class="hero-in">
+    <div class="hero-txt">
+      <svg class="mascot" viewBox="0 0 64 64" aria-hidden="true"><defs><radialGradient id="mg" cx="38%" cy="30%" r="80%"><stop offset="0%" stop-color="#ffe9b0"/><stop offset="55%" stop-color="#f6b73c"/><stop offset="100%" stop-color="#e07b06"/></radialGradient></defs><g stroke="#ffd98a" stroke-width="4.5" stroke-linecap="round"><path d="M32 3v6M10 12l4 4.5M54 12l-4 4.5M4 32h6M54 32h6"/></g><circle cx="32" cy="35" r="19" fill="url(#mg)"/><ellipse cx="25.5" cy="33" rx="3.4" ry="4.6" fill="#3a2410"/><ellipse cx="38.5" cy="33" rx="3.4" ry="4.6" fill="#3a2410"/><circle cx="26.7" cy="31.2" r="1.3" fill="#fff"/><circle cx="39.7" cy="31.2" r="1.3" fill="#fff"/><path d="M27 41.5c1.6 2 8.4 2 10 0" stroke="#3a2410" stroke-width="2.6" fill="none" stroke-linecap="round"/><circle cx="19.5" cy="39.5" r="3" fill="#ffb59e" opacity=".85"/><circle cx="44.5" cy="39.5" r="3" fill="#ffb59e" opacity=".85"/></svg>
+      <div>
+        <h1 id="t-title">頻道總覽</h1>
+        <p class="slogan" id="t-slogan">廣東話・免費・日日有新節目</p>
+      </div>
+    </div>
+    <div class="hero-links">
+      <a href="https://ai-virtual-tv-network-hk.pages.dev" target="_blank" rel="noopener"><span id="t-heroweb">電視網絡官網</span> ↗</a>
+      <a href="https://www.instagram.com/aivirtualnews.hk" target="_blank" rel="noopener">Instagram ↗</a>
+      <button type="button" id="shareBtn"><span id="t-share">分享呢頁</span></button>
+    </div>
+    <button type="button" class="settings-btn" id="settingsBtn" aria-expanded="false" aria-controls="settingsPanel">⚙ <span id="t-settings">設定</span></button>
+  </div>
+  <div class="settings-panel" id="settingsPanel" hidden>
+    <div class="set-row"><span id="t-langLabel">語言</span>
+      <div class="seg" role="group" id="langGroup" aria-label="語言">
+        <button type="button" data-lang="hant" aria-pressed="true">繁體</button>
+        <button type="button" data-lang="hans" aria-pressed="false">简体</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+    <div class="set-row"><span id="t-fsLabel">字體</span>
+      <div class="seg" role="group" id="fsGroup" aria-label="字體大小">
+        <button type="button" data-fs="17" aria-pressed="true">A</button>
+        <button type="button" data-fs="19" aria-pressed="false">A+</button>
+        <button type="button" data-fs="22" aria-pressed="false">A++</button>
+      </div>
+    </div>
+    <div class="set-row"><span id="t-modeLabel">模式</span>
+      <div class="seg" role="group" id="modeGroup" aria-label="模式">
+        <button type="button" data-mode="general" aria-pressed="true" id="t-modeGen">一般</button>
+        <button type="button" data-mode="advanced" aria-pressed="false" id="t-modeAdv">進階</button>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="wrap">
+  <div class="toolbar">
+    <div class="searchrow">
+      <label class="search">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+        <input id="q" type="search" autocomplete="off">
+      </label>
+    </div>
+    <div class="pick-row">
+      <p class="pick-label" id="t-pick">你想睇咩？</p>
+      <div class="filters" id="filters" role="group"></div>
+    </div>
+    <p class="rec" id="rec" aria-live="polite"></p>
+    <p class="count" id="count" aria-live="polite"></p>
+  </div>
+
+  <section id="sec-tv">
+    <div class="sec-head"><h2 id="t-tv">AI 電視網絡 HK</h2><span class="tag" id="t-tvtag">六個頻道</span></div>
+    <p class="sec-note" id="t-tvnote">共用官網同 Instagram，網站入口一律去官網再揀頻道專頁。</p>
+    <div class="grid" id="grid-tv"></div>
+  </section>
+
+  <section id="sec-today">
+    <div class="sec-head"><h2 id="t-today">今日節目</h2><span class="tag" id="t-todaytag">固定時段</span></div>
+    <p class="sec-note" id="t-todaynote">以下係各頻道固定播出時段，實際以各頻道公布為準。</p>
+    <div class="today-grid" id="todayGrid"></div>
+  </section>
+
+  <section id="sec-ind">
+    <div class="sec-head"><h2 id="t-ind">獨立品牌</h2><span class="tag" id="t-indtag">唔屬於電視網絡旗下</span></div>
+    <p class="sec-note" id="t-indnote">以下品牌獨立運作，本頁只作索引；各有自己嘅網站同頻道。</p>
+    <div class="grid" id="grid-ind"></div>
+  </section>
+
+  <p class="empty" id="empty"></p>
+
+  <section id="sec-sub">
+    <div class="sec-head"><h2 id="t-subh">一鍵訂閱清單</h2></div>
+    <div class="sub-box">
+      <p id="t-subnote">八個 YouTube 頻道排好晒，逐個撳開去訂閱；撳過嘅掣會變綠色，方便你知去到邊個。《智科快線 HK》只做網站加社交，冇 YouTube，所以唔喺清單入面。</p>
+      <ol class="sub-list" id="sublist"></ol>
+    </div>
+  </section>
+
+  <section id="sec-share">
+    <div class="sec-head"><h2 id="t-shareH">分享俾朋友</h2></div>
+    <p class="sec-note" id="t-shareNote">覺得啱睇，分享俾家人朋友，一齊揀啱自己嘅廣東話節目。</p>
+    <div class="share-row">
+      <a id="sh-wa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+      <a id="sh-fb" href="#" target="_blank" rel="noopener">Facebook</a>
+      <a id="sh-th" href="#" target="_blank" rel="noopener">Threads</a>
+      <button type="button" id="sh-copy"><span id="sh-copy-label">複製連結</span></button>
+    </div>
+  </section>
+
+  <section id="sec-disc">
+    <div class="sec-head"><h2 id="t-disch">關於呢頁</h2></div>
+    <div class="disc-box">
+      <ul>
+        <li id="t-disc1">節目由 AI 協助製作，主持係虛擬主播，並非真人。</li>
+        <li id="t-disc2">新聞同重要資訊以官方來源為準。</li>
+        <li id="t-disc3">健康內容唔係醫療建議；財經內容唔係投資建議。</li>
+        <li id="t-disc4">本站冇廣告，唔追蹤訪客。</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    <p id="t-foot1">資料更新日期：2026-12-31</p>
+    <p id="t-foot2">開台日期以各頻道公布為準・各品牌名稱屬其持有人。</p>
+    <p class="a2hs" id="t-a2hs">小提示：可以將呢頁加到手機主畫面，之後一撳就開。</p>
+  </footer>
+</div>
+
+<nav class="bottomnav" id="bottomnav" aria-label="分頁">
+  <button type="button" data-nav="top" aria-current="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg><span id="t-navHome">總覽</span></button>
+  <button type="button" data-nav="sec-tv" aria-current="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="m8.5 2.5 3.5 3.5 3.5-3.5"/></svg><span id="t-navTv">電視網絡</span></button>
+  <button type="button" data-nav="sec-ind" aria-current="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 4 7v5c0 4.8 3.4 7.6 8 9 4.6-1.4 8-4.2 8-9V7l-8-3.5Z"/></svg><span id="t-navInd">獨立品牌</span></button>
+  <button type="button" data-nav="sec-sub" aria-current="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12a1 1 0 0 1 1 1v15l-7-4.2L5 20V5a1 1 0 0 1 1-1Z"/></svg><span id="t-navSub">訂閱清單</span></button>
+</nav>
+
+<script>
+var ICONS={
+ news:'<path d="M4 5h13v14H4zM17 8h3v11h-3M7 9h7M7 13h7M7 17h4"/>',
+ cpu:'<rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 2v3M14 2v3M10 19v3M14 19v3M2 10h3M2 14h3M19 10h3M19 14h3"/>',
+ family:'<circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="10" r="2.4"/><path d="M3.5 20c.6-3.4 2.8-5 5.5-5s4.9 1.6 5.5 5M15.5 15.4c2.4-.3 4.4 1.2 5 4.1"/>',
+ moon:'<path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z"/>',
+ book:'<path d="M5 4h13a1 1 0 0 1 1 1v14H6a1 1 0 0 1-1-1V4Z"/><path d="M5 17a1 1 0 0 1 1-1h13"/>',
+ heart:'<path d="M12 20.5S4 15.5 4 9.8A4.6 4.6 0 0 1 12 6a4.6 4.6 0 0 1 8 3.8c0 5.7-8 10.7-8 10.7Z"/>',
+ sun:'<circle cx="12" cy="13" r="4"/><path d="M12 3v2.5M4.5 6l1.8 1.8M19.5 6l-1.8 1.8M3 13h2.5M18.5 13H21M4 20h16"/>',
+ bolt:'<path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2Z"/>',
+ clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/>'
+};
+var YT='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.8 2.8 0 0 0-2-2C17.9 4.8 12 4.8 12 4.8s-5.9 0-7.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2 12a29 29 0 0 0 .4 4.8 2.8 2.8 0 0 0 2 2c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22 12a29 29 0 0 0-.4-4.8ZM10 15.2V8.8L15.5 12 10 15.2Z"/></svg>';
+var WEB='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.7 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.7-4-9s1.3-6.4 4-9Z"/></svg>';
+var IG='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>';
+
+var TVWEB='https://ai-virtual-tv-network-hk.pages.dev';
+var TVIG='https://www.instagram.com/aivirtualnews.hk';
+
+var CH=[
+ {id:'news',sec:'tv',cat:['news'],color:'#3d6e9e',icon:'news',yt:'https://www.youtube.com/@AIVirtualNewsHK',web:TVWEB,ig:TVIG,handle:'@AIVirtualNewsHK',
+  name:{hant:'新聞台《AI 虛擬新聞報道》',hans:'新闻台《AI 虚拟新闻报道》',en:'News — AI Virtual News HK'},
+  status:{hant:'每日播出',hans:'每日播出',en:'Daily'},
+  pos:{hant:'早午晚三集加特備，香港、大中華、國際、財經同 AI 五類新聞一次睇晒。',hans:'早午晚三集加特备，香港、大中华、国际、财经和 AI 五类新闻一次看完。',en:'Morning, midday and evening bulletins plus specials — Hong Kong, Greater China, world, finance and AI news.'},
+  aud:{hant:'想快速掌握每日大事嘅香港觀眾',hans:'想快速掌握每日大事的香港观众',en:'Hong Kong viewers who want the day’s essentials fast'},
+  prog:{hant:'08:05／13:22／19:30《環球縱橫》／20:30 特備／21:11；廣東話加普通話新聞',hans:'08:05／13:22／19:30《环球纵横》／20:30 特备／21:11；广东话加普通话新闻',en:'08:05 / 13:22 / 19:30 Global Focus / 20:30 Special / 21:11; Cantonese and Putonghua bulletins'}},
+ {id:'tech',sec:'tv',cat:['tech'],color:'#2f8f83',icon:'cpu',yt:'https://www.youtube.com/@LearnAIUseTechHK',web:TVWEB,ig:TVIG,handle:'@LearnAIUseTechHK',
+  name:{hant:'科技台《學 AI・用科技 HK》',hans:'科技台《学 AI・用科技 HK》',en:'Tech — Learn AI, Use Tech HK'},
+  status:{hant:'每日播出',hans:'每日播出',en:'Daily'},
+  pos:{hant:'AI 工具實測、科技新聞、平台教學，同零基礎都跟到嘅公開考試精讀。',hans:'AI 工具实测、科技新闻、平台教学，和零基础都跟得上的公开考试精读。',en:'Hands-on AI tool tests, tech news, platform tutorials and exam courses that start from zero.'},
+  aud:{hant:'想學 AI 同科技、準備公開考試嘅觀眾',hans:'想学 AI 和科技、准备公开考试的观众',en:'Learners of AI and tech, and candidates preparing for public exams'},
+  prog:{hant:'精讀 07:00／17:00（AZ-802、CCNA 等）；科技新聞、工具實測、平台教學',hans:'精读 07:00／17:00（AZ-802、CCNA 等）；科技新闻、工具实测、平台教学',en:'Exam courses 07:00 / 17:00 (AZ-802, CCNA and more); tech news, tool tests and tutorials'}},
+ {id:'family',sec:'tv',cat:['family'],color:'#dd7a5f',icon:'family',yt:'https://www.youtube.com/@GrowingTogetherHK',web:TVWEB,ig:TVIG,handle:'@GrowingTogetherHK',
+  name:{hant:'《陪住長大 HK》',hans:'《陪住长大 HK》',en:'Growing Together HK'},
+  status:{hant:'2027-01-01 開台',hans:'2027-01-01 开台',en:'Launches 2027-01-01'},
+  pos:{hant:'親子陪伴頻道：兒童故事、英文同普通話拼音，仲有俾家長嘅實用節目。',hans:'亲子陪伴频道：儿童故事、英文和普通话拼音，还有给家长的实用节目。',en:'A family channel: children’s stories, English and Putonghua phonics, and practical programmes for parents.'},
+  aud:{hant:'小朋友同家長，尤其係幼兒同小學生家庭',hans:'小朋友和家长，尤其是幼儿和小学生家庭',en:'Children and parents, especially families with young and primary-school kids'},
+  prog:{hant:'親子故事、英文／普通話拼音、家長節目',hans:'亲子故事、英文／普通话拼音、家长节目',en:'Family stories, English / Putonghua phonics and parent programmes'}},
+ {id:'night',sec:'tv',cat:['story'],color:'#6c6fb5',icon:'moon',yt:'https://www.youtube.com/@NightRestStoriesHK',web:TVWEB,ig:TVIG,handle:'@NightRestStoriesHK',
+  name:{hant:'《夜安故事音樂台》',hans:'《夜安故事音乐台》',en:'NightRest Stories HK'},
+  status:{hant:'2027-01-01 開台',hans:'2027-01-01 开台',en:'Launches 2027-01-01'},
+  pos:{hant:'瞓前慢慢聽：睡前故事、詩篇晚禱同純音樂，陪你安靜落嚟。',hans:'睡前慢慢听：睡前故事、诗篇晚祷和纯音乐，陪你安静下来。',en:'Wind down at night: bedtime stories, evening psalms and instrumental music.'},
+  aud:{hant:'想喺夜晚放鬆心情嘅任何年齡觀眾',hans:'想在夜晚放松心情的任何年龄观众',en:'Anyone who wants a calm end to the day'},
+  prog:{hant:'睡前故事、詩篇晚禱、純音樂；廣東話為主，另有普通話版',hans:'睡前故事、诗篇晚祷、纯音乐；广东话为主，另有普通话版',en:'Bedtime stories, evening psalms, instrumental music; mainly Cantonese, with Putonghua versions'}},
+ {id:'story',sec:'tv',cat:['story','family'],color:'#a97c2f',icon:'book',yt:'https://www.youtube.com/@StoriesTogetherHK',web:TVWEB,ig:TVIG,handle:'@StoriesTogetherHK',
+  name:{hant:'《故事同行 HK》',hans:'《故事同行 HK》',en:'Stories Together HK'},
+  status:{hant:'2027-01-01 開台',hans:'2027-01-01 开台',en:'Launches 2027-01-01'},
+  pos:{hant:'「由細到大，故事同行」——全齡分時段講公版故事，四大名著、唐詩、歷史人物。',hans:'「由细到大，故事同行」——全龄分时段讲公版故事，四大名著、唐诗、历史人物。',en:'“Stories together, from young to old” — public-domain tales by age group: the Four Great Classics, Tang poetry and historical figures.'},
+  aud:{hant:'鍾意聽故事嘅兒童、青少年同成人',hans:'喜欢听故事的儿童、青少年和成人',en:'Children, teens and adults who love a good story'},
+  prog:{hant:'分齡時段播出：兒童、青少年、成人故事',hans:'分龄时段播出：儿童、青少年、成人故事',en:'Age-banded slots for children, teens and adults'}},
+ {id:'elder',sec:'tv',cat:['elder'],color:'#4c956c',icon:'heart',yt:'https://www.youtube.com/@GoldenAgeWellnessHK',web:TVWEB,ig:TVIG,handle:'@GoldenAgeWellnessHK',
+  name:{hant:'《樂齡安康台 Golden Age Wellness HK》',hans:'《乐龄安康台 Golden Age Wellness HK》',en:'Golden Age Wellness HK'},
+  status:{hant:'2027-01-18 預告・02-01 正式開台',hans:'2027-01-18 预告・02-01 正式开台',en:'Preview 2027-01-18 · Launches 2027-02-01'},
+  pos:{hant:'俾長者嘅生活台：長者生活、健康資訊同手機防騙。',hans:'给长者的生活台：长者生活、健康资讯和手机防骗。',en:'A channel for seniors: senior living, health information and phone-scam safety.'},
+  aud:{hant:'長者同照顧者',hans:'长者和照顾者',en:'Seniors and their carers'},
+  prog:{hant:'星期一、三、五 09:30；健康內容用官方來源，唔診斷、唔處方',hans:'星期一、三、五 09:30；健康内容用官方来源，不诊断、不处方',en:'Mon / Wed / Fri 09:30; health content from official sources, no diagnosis or prescriptions'}},
+ {id:'morning',sec:'ind',igSoon:true,cat:['faith'],color:'#e9a23b',icon:'sun',yt:'https://www.youtube.com/@MorningLightMediaHK',web:'https://matthewksc1219.github.io/morning-light-media/',ig:null,handle:'@MorningLightMediaHK',
+  name:{hant:'《晨光傳播》',hans:'《晨光传播》',en:'Morning Light Media'},
+  status:{hant:'2027-01-01 開台',hans:'2027-01-01 开台',en:'Launches 2027-01-01'},
+  pos:{hant:'基督教信仰頻道：每日經文、365 日讀經之旅同靈修分享，陪你由清晨開始。',hans:'基督教信仰频道：每日经文、365 日读经之旅和灵修分享，陪你由清晨开始。',en:'A Christian channel: daily verse, a 365-day Bible reading journey and devotional sharing to start your morning.'},
+  aud:{hant:'基督徒同對信仰有興趣嘅朋友',hans:'基督徒和对信仰有兴趣的朋友',en:'Christians and anyone curious about the faith'},
+  prog:{hant:'每日經文、365 日讀經、靈修節目',hans:'每日经文、365 日读经、灵修节目',en:'Daily verse, 365-day Bible reading, devotionals'}},
+ {id:'wire',sec:'ind',igSoon:true,cat:['news','tech'],color:'#7c6aae',icon:'bolt',yt:null,web:'https://ai-tech-wire-hk.pages.dev',ig:null,handle:'ai-tech-wire-hk.pages.dev',
+  name:{hant:'《智科快線 HK AI Tech Wire HK》',hans:'《智科快线 HK AI Tech Wire HK》',en:'AI Tech Wire HK'},
+  status:{hant:'網站＋社交',hans:'网站＋社交',en:'Website + social'},
+  pos:{hant:'AI 同科技快訊，加每日一課 AI 教學；只做網站加社交，唔開 YouTube。',hans:'AI 和科技快讯，加每日一课 AI 教学；只做网站加社交，不开 YouTube。',en:'AI and tech wire news plus a daily AI lesson; website and social only — no YouTube channel.'},
+  aud:{hant:'想緊貼 AI 動向、每日學少少嘅讀者',hans:'想紧贴 AI 动向、每日学一点的读者',en:'Readers tracking AI who like learning a little every day'},
+  prog:{hant:'AI／科技快訊；每日 AI 教學一課',hans:'AI／科技快讯；每日 AI 教学一课',en:'AI and tech wire news; one AI lesson daily'}},
+ {id:'three',sec:'ind',igSoon:true,cat:['news','tech'],color:'#3e8fa3',icon:'clock',yt:'https://www.youtube.com/@AITech3MinHK',web:'https://matthewksc1219.github.io/aitech3minhk/',ig:null,handle:'@AITech3MinHK',
+  name:{hant:'《AI科技三分鐘》',hans:'《AI科技三分钟》',en:'AI Tech in 3 Minutes HK'},
+  status:{hant:'每日三次',hans:'每日三次',en:'Three times daily'},
+  pos:{hant:'三分鐘講清科技大事，由三仔、鷹博士同醒哥陪你睇。',hans:'三分钟讲清科技大事，由三仔、鹰博士和醒哥陪你看。',en:'Tech headlines explained in three minutes, hosted by Sam Jai, Dr Eagle and Sing Gor.'},
+  aud:{hant:'忙碌但想跟貼科技新聞嘅觀眾',hans:'忙碌但想跟贴科技新闻的观众',en:'Busy viewers who still want to keep up with tech news'},
+  prog:{hant:'08:00 隔夜快訊／13:00 安全實用／20:00 深度分析',hans:'08:00 隔夜快讯／13:00 安全实用／20:00 深度分析',en:'08:00 Overnight brief / 13:00 Safety & practical / 20:00 Deep dive'}}
+];
+
+var UI={
+ hant:{title:'頻道總覽 Channel Guide HK',slogan:'廣東話・免費・日日有新節目',sub:'AI 電視網絡 HK「日日陪你，睇得安心」——六個電視頻道加三個獨立品牌，撳掣即去 YouTube 或網站。',heroweb:'電視網絡官網',h1:"頻道總覽",share:"分享呢頁",copied:"連結已複製 ✓",navHome:"總覽",navTv:"電視網絡",navInd:"獨立品牌",navSub:"訂閱清單",modeGen:"一般",modeAdv:"進階",modeLabel:"模式",a2hs:"小提示：可以將呢頁加到手機主畫面，之後一撳就開。",settings:"設定",langLabel:"語言",fsLabel:"字體",detail:"詳情",hide:"收起",pick:"你想睇咩？",subBtn:"訂閱",latest:"睇最新",today:"今日節目",todaytag:"固定時段",todaynote:"以下係各頻道固定播出時段，實際以各頻道公布為準。",next:"下一個時段",shareH:"分享俾朋友",shareNote:"覺得啱睇，分享俾家人朋友，一齊揀啱自己嘅廣東話節目。",copyLink:"複製連結",shareText:"頻道總覽 Channel Guide HK：廣東話新聞、AI 教學、親子、長者同睡前故事，一個入口搵晒，免費睇！",rec_news:"推薦：新聞台早午晚三集掌握大事；《AI科技三分鐘》三分鐘睇科技快訊；《智科快線》網站睇 AI 快訊。",rec_tech:"推薦：科技台有 AI 實測同零基礎精讀；《AI科技三分鐘》啱忙人快速跟貼；《智科快線》每日一課 AI 教學。",rec_family:"推薦：《陪住長大》有親子故事同拼音；《故事同行》分齡講故事；《夜安故事音樂台》瞓前陪小朋友安靜落嚟。",rec_story:"推薦：《夜安故事音樂台》瞓前慢慢聽；《故事同行》四大名著同唐詩；《陪住長大》親子故事。",rec_elder:"推薦：《樂齡安康台》長者生活同手機防騙；《夜安故事音樂台》夜晚放鬆；新聞台跟貼每日大事。",rec_faith:"推薦：《晨光傳播》每日經文同 365 日讀經；《夜安故事音樂台》詩篇晚禱陪你安靜。",search:'搜尋頻道、節目…',tv:'AI 電視網絡 HK',tvtag:'六個頻道',tvnote:'共用官網同 Instagram，網站入口一律去官網再揀頻道專頁。',ind:'獨立品牌',indtag:'唔屬於電視網絡旗下',indnote:'以下品牌獨立運作，本頁只作索引；各有自己嘅網站同頻道。',subh:'一鍵訂閱清單',subnote:'八個 YouTube 頻道排好晒，逐個撳開去訂閱；撳過嘅掣會變綠色，方便你知去到邊個。《智科快線 HK》只做網站加社交，冇 YouTube，所以唔喺清單入面。',disch:'關於呢頁',disc1:'節目由 AI 協助製作，主持係虛擬主播，並非真人。',disc2:'新聞同重要資訊以官方來源為準。',disc3:'健康內容唔係醫療建議；財經內容唔係投資建議。',disc4:'本站冇廣告，唔追蹤訪客。',foot1:'資料更新日期：2026-12-31',foot2:'開台日期以各頻道公布為準・各品牌名稱屬其持有人。',aud:'適合：',prog:'主要節目／時段：',yt:'去 YouTube',web:'去網站',ig:'Instagram',soon:'IG 籌備中',open:'開 YouTube 訂閱',opened:'已開啟 ✓',empty:'搵唔到符合嘅頻道，試吓改搜尋字或者揀「全部」。',count:function(n){return '顯示 '+n+' 個頻道'},cats:{all:'全部',news:'睇新聞',tech:'學 AI 科技',family:'家長小朋友',story:'聽故事瞓覺',elder:'長者生活',faith:'信仰靈修'},fs:'字體大小'},
+ hans:{title:'频道总览 Channel Guide HK',slogan:'广东话・免费・日日有新节目',sub:'AI 电视网络 HK「日日陪你，睇得安心」——六个电视频道加三个独立品牌，按按钮即去 YouTube 或网站。',heroweb:'电视网络官网',h1:"频道总览",share:"分享本页",copied:"连结已复制 ✓",navHome:"总览",navTv:"电视网络",navInd:"独立品牌",navSub:"订阅清单",modeGen:"一般",modeAdv:"进阶",modeLabel:"模式",a2hs:"小提示：可以将本页加到手机主画面，之后一按就开。",settings:"设置",langLabel:"语言",fsLabel:"字体",detail:"详情",hide:"收起",pick:"你想看什么？",subBtn:"订阅",latest:"看最新",today:"今日节目",todaytag:"固定时段",todaynote:"以下是各频道固定播出时段，实际以各频道公布为准。",next:"下一个时段",shareH:"分享给朋友",shareNote:"觉得适合，分享给家人朋友，一起选适合自己的广东话节目。",copyLink:"复制连结",shareText:"频道总览 Channel Guide HK：广东话新闻、AI 教学、亲子、长者和睡前故事，一个入口找齐，免费看！",rec_news:"推荐：新闻台早午晚三集掌握大事；《AI科技三分钟》三分钟看科技快讯；《智科快线》网站看 AI 快讯。",rec_tech:"推荐：科技台有 AI 实测和零基础精读；《AI科技三分钟》适合忙人快速跟贴；《智科快线》每日一课 AI 教学。",rec_family:"推荐：《陪住长大》有亲子故事和拼音；《故事同行》分龄讲故事；《夜安故事音乐台》睡前陪小朋友安静下来。",rec_story:"推荐：《夜安故事音乐台》睡前慢慢听；《故事同行》四大名著和唐诗；《陪住长大》亲子故事。",rec_elder:"推荐：《乐龄安康台》长者生活和手机防骗；《夜安故事音乐台》夜晚放松；新闻台跟贴每日大事。",rec_faith:"推荐：《晨光传播》每日经文和 365 日读经；《夜安故事音乐台》诗篇晚祷陪你安静。",search:'搜寻频道、节目…',tv:'AI 电视网络 HK',tvtag:'六个频道',tvnote:'共用官网和 Instagram，网站入口一律去官网再选频道专页。',ind:'独立品牌',indtag:'不属于电视网络旗下',indnote:'以下品牌独立运作，本页只作索引；各有自己的网站和频道。',subh:'一键订阅清单',subnote:'八个 YouTube 频道排好了，逐个按开去订阅；按过的按钮会变绿色，方便你知道去到哪个。《智科快线 HK》只做网站加社交，没有 YouTube，所以不在清单里面。',disch:'关于本页',disc1:'节目由 AI 协助制作，主持是虚拟主播，并非真人。',disc2:'新闻和重要资讯以官方来源为准。',disc3:'健康内容不是医疗建议；财经内容不是投资建议。',disc4:'本站没有广告，不追踪访客。',foot1:'资料更新日期：2026-12-31',foot2:'开台日期以各频道公布为准・各品牌名称属其持有人。',aud:'适合：',prog:'主要节目／时段：',yt:'去 YouTube',web:'去网站',ig:'Instagram',soon:'IG 筹备中',open:'开 YouTube 订阅',opened:'已开启 ✓',empty:'找不到符合的频道，试试改搜寻字或者选「全部」。',count:function(n){return '显示 '+n+' 个频道'},cats:{all:'全部',news:'看新闻',tech:'学 AI 科技',family:'家长小朋友',story:'听故事睡觉',elder:'长者生活',faith:'信仰灵修'},fs:'字体大小'},
+ en:{title:'Channel Guide HK',slogan:'Cantonese · Free · New programmes daily',sub:'AI Virtual TV Network HK — “With you every day, watch with peace of mind”: six TV channels plus three independent brands, one tap to YouTube or their websites.',heroweb:'TV Network Website',h1:"Channel Guide HK",share:"Share",copied:"Link copied ✓",navHome:"Overview",navTv:"TV Network",navInd:"Independent",navSub:"Subscribe",modeGen:"Standard",modeAdv:"Advanced",modeLabel:"Mode",a2hs:"Tip: add this page to your phone home screen for one-tap access.",settings:"Settings",langLabel:"Language",fsLabel:"Font",detail:"Details",hide:"Hide",pick:"What do you want to watch?",subBtn:"Subscribe",latest:"Latest videos",today:"Today's Programmes",todaytag:"Fixed slots",todaynote:"Fixed broadcast slots; actual schedules follow each channel’s announcements.",next:"Next slot",shareH:"Share with friends",shareNote:"Found something you like? Share it with family and friends.",copyLink:"Copy link",shareText:"Channel Guide HK: Cantonese news, AI lessons, family, senior and bedtime-story channels in one free guide!",rec_news:"Try: the News channel three times a day; AI Tech in 3 Minutes for quick tech headlines; AI Tech Wire for AI news on the web.",rec_tech:"Try: the Tech channel for hands-on AI tests and from-zero exam courses; AI Tech in 3 Minutes if you are busy; AI Tech Wire for a daily AI lesson.",rec_family:"Try: Growing Together for family stories and phonics; Stories Together by age group; NightRest to wind kids down at bedtime.",rec_story:"Try: NightRest Stories before bed; Stories Together for the classics and Tang poetry; Growing Together for family tales.",rec_elder:"Try: Golden Age Wellness for senior living and phone safety; NightRest for calm evenings; News for the day’s essentials.",rec_faith:"Try: Morning Light Media for the daily verse and 365-day reading; NightRest evening psalms for a quiet close to the day.",search:'Search channels or programmes…',tv:'AI Virtual TV Network HK',tvtag:'Six channels',tvnote:'One shared website and Instagram; website buttons go to the main site, then pick the channel page.',ind:'Independent Brands',indtag:'Not part of the TV network',indnote:'The brands below operate independently; this page is an index only. Each has its own website and channel.',subh:'One-Tap Subscribe List',subnote:'All eight YouTube channels in order — open each one to subscribe. Buttons turn green once opened so you can keep track. AI Tech Wire HK is website-and-social only, so it is not on this list.',disch:'About This Page',disc1:'Programmes are produced with AI assistance; presenters are virtual hosts, not real people.',disc2:'For news and important information, official sources prevail.',disc3:'Health content is not medical advice; finance content is not investment advice.',disc4:'This site carries no advertising and does not track visitors.',foot1:'Updated 2026-12-31',foot2:'Launch dates are subject to each channel’s announcements · Brand names belong to their respective owners.',aud:'Best for: ',prog:'Key programmes / times: ',yt:'YouTube',web:'Website',ig:'Instagram',soon:'IG coming soon',open:'Open YouTube to subscribe',opened:'Opened ✓',empty:'No channel matches. Try different keywords or choose “All”.',count:function(n){return 'Showing '+n+' channel'+(n===1?'':'s')},cats:{all:'All',news:'News',tech:'Learn AI & Tech',family:'Parents & Kids',story:'Stories & Sleep',elder:'Senior Living',faith:'Faith'},fs:'Font size'}
+};
+var CATS=['all','news','tech','family','story','elder','faith'];
+var lang='hant', cat='all', opened={}, expanded={};
+
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function card(c){
+ var u=UI[lang];
+ var btns='';
+ if(c.yt) btns+='<div class="btnrow"><a class="btn yt" href="'+c.yt+'?sub_confirmation=1" target="_blank" rel="noopener">'+YT+u.subBtn+'</a><a class="btn latest" href="'+c.yt+'/videos" target="_blank" rel="noopener">'+u.latest+'</a></div>';
+ var second='';
+ if(c.web) second+='<a class="btn web" href="'+c.web+'" target="_blank" rel="noopener">'+WEB+u.web+'</a>';
+ if(c.ig) second+='<a class="btn ig" href="'+c.ig+'" target="_blank" rel="noopener">'+IG+u.ig+'</a>';
+ else if(c.igSoon) second+='<span class="chip-off">'+u.soon+'</span>';
+ if(!c.yt){ btns='<a class="btn yt" href="'+c.web+'" target="_blank" rel="noopener">'+WEB+u.web+'</a>'; second='<span class="chip-off">'+u.soon+'</span>'; }
+ btns+='<div class="btnrow">'+second+'</div>';
+ var isOpen=expanded[c.id]?' open':'';
+ return '<article class="card'+isOpen+'" style="--c:'+c.color+'"><div class="bar"></div><div class="body">'
+  +'<div class="top"><div class="badge-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+ICONS[c.icon]+'</svg></div>'
+  +'<div class="namewrap"><h3 title="'+esc(c.name[lang])+'">'+esc(c.name[lang])+'</h3><div class="subline"><span class="handle">'+esc(c.handle)+'</span><span class="status">'+esc(c.status[lang])+'</span></div></div>'
+  +'<button type="button" class="detail-btn" data-detail="'+c.id+'" aria-expanded="'+(!!expanded[c.id])+'">'+(expanded[c.id]?u.hide:u.detail)+'</button></div>'
+  +'<p class="pos">'+esc(c.pos[lang])+'</p>'
+  +'<div class="more"><p class="meta"><b>'+u.aud+'</b>'+esc(c.aud[lang])+'</p>'
+  +'<p class="meta prog"><b>'+u.prog+'</b>'+esc(c.prog[lang])+'</p></div>'
+  +'<div class="btns">'+btns+'</div></div></article>';
+}
+function matches(c){
+ if(cat!=='all'&&c.cat.indexOf(cat)<0) return false;
+ var q=document.getElementById('q').value.trim().toLowerCase();
+ if(!q) return true;
+ var hay=[c.handle,c.name.hant,c.name.hans,c.name.en,c.pos.hant,c.pos.hans,c.pos.en,c.prog.hant,c.prog.en].join(' ').toLowerCase();
+ return hay.indexOf(q)>=0;
+}
+function render(){
+ var u=UI[lang];
+ document.documentElement.lang=lang==='en'?'en':(lang==='hans'?'zh-Hans':'zh-Hant-HK');
+ document.title=u.title;
+ var map={h1:'t-title',slogan:'t-slogan',heroweb:'t-heroweb',share:'t-share',settings:'t-settings',langLabel:'t-langLabel',fsLabel:'t-fsLabel',modeLabel:'t-modeLabel',pick:'t-pick',today:'t-today',todaytag:'t-todaytag',todaynote:'t-todaynote',shareH:'t-shareH',shareNote:'t-shareNote',navHome:'t-navHome',navTv:'t-navTv',navInd:'t-navInd',navSub:'t-navSub',modeGen:'t-modeGen',modeAdv:'t-modeAdv',a2hs:'t-a2hs',tv:'t-tv',tvtag:'t-tvtag',tvnote:'t-tvnote',ind:'t-ind',indtag:'t-indtag',indnote:'t-indnote',subh:'t-subh',subnote:'t-subnote',disch:'t-disch',disc1:'t-disc1',disc2:'t-disc2',disc3:'t-disc3',disc4:'t-disc4',foot1:'t-foot1',foot2:'t-foot2'};
+ for(var k in map) document.getElementById(map[k]).textContent=u[k];
+ document.getElementById('q').placeholder=u.search;
+ document.getElementById('fsGroup').setAttribute('aria-label',u.fs);
+ document.getElementById('langGroup').setAttribute('aria-label',u.langLabel);
+ document.getElementById('modeGroup').setAttribute('aria-label',u.modeLabel);
+ document.getElementById('filters').innerHTML=CATS.map(function(c){
+   return '<button type="button" data-cat="'+c+'" aria-pressed="'+(cat===c)+'">'+u.cats[c]+'</button>';
+ }).join('');
+ var tv=CH.filter(function(c){return c.sec==='tv'&&matches(c)});
+ var ind=CH.filter(function(c){return c.sec==='ind'&&matches(c)});
+ document.getElementById('grid-tv').innerHTML=tv.map(card).join('');
+ document.getElementById('grid-ind').innerHTML=ind.map(card).join('');
+ document.getElementById('sec-tv').style.display=tv.length?'':'none';
+ document.getElementById('sec-ind').style.display=ind.length?'':'none';
+ var n=tv.length+ind.length;
+ document.getElementById('count').textContent=u.count(n);
+ var em=document.getElementById('empty');
+ em.textContent=u.empty; em.style.display=n?'none':'block';
+ var subs=CH.filter(function(c){return c.yt});
+ document.getElementById('sublist').innerHTML=subs.map(function(c,i){
+   var done=opened[c.id];
+   return '<li><span class="no">'+(i+1)+'</span><span class="nm">'+esc(c.name[lang])+'<small>'+esc(c.handle)+'</small></span>'
+    +'<a href="'+c.yt+'" target="_blank" rel="noopener" data-sub="'+c.id+'" class="'+(done?'opened':'')+'">'+YT+(done?u.opened:u.open)+'</a></li>';
+ }).join('');
+ renderExtras(u);
+}
+document.getElementById('filters').addEventListener('click',function(e){
+ var b=e.target.closest('[data-cat]'); if(!b)return; cat=b.dataset.cat; render();
+});
+document.getElementById('q').addEventListener('input',render);
+document.querySelector('.wrap').addEventListener('click',function(e){
+ var b=e.target.closest('[data-detail]'); if(!b)return;
+ var id=b.dataset.detail; expanded[id]=!expanded[id];
+ var cardEl=b.closest('.card'); cardEl.classList.toggle('open',!!expanded[id]);
+ b.setAttribute('aria-expanded',!!expanded[id]);
+ b.textContent=expanded[id]?UI[lang].hide:UI[lang].detail;
+});
+var settingsBtn=document.getElementById('settingsBtn'),settingsPanel=document.getElementById('settingsPanel');
+function closeSettings(){settingsPanel.hidden=true;settingsBtn.setAttribute('aria-expanded','false');}
+settingsBtn.addEventListener('click',function(e){
+ e.stopPropagation();
+ var open=settingsPanel.hidden;
+ settingsPanel.hidden=!open;
+ settingsBtn.setAttribute('aria-expanded',open?'true':'false');
+});
+settingsPanel.addEventListener('click',function(e){e.stopPropagation();});
+document.addEventListener('click',function(){if(!settingsPanel.hidden)closeSettings();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!settingsPanel.hidden){closeSettings();settingsBtn.focus();}});
+document.querySelectorAll('[data-lang]').forEach(function(b){
+ b.addEventListener('click',function(){
+  lang=b.dataset.lang; savePref('cg-lang',lang);
+  document.querySelectorAll('[data-lang]').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+  render();
+ });
+});
+document.querySelectorAll('[data-fs]').forEach(function(b){
+ b.addEventListener('click',function(){
+  document.documentElement.style.setProperty('--fs',b.dataset.fs+'px'); savePref('cg-fs',b.dataset.fs);
+  document.querySelectorAll('[data-fs]').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+ });
+});
+document.getElementById('sublist').addEventListener('click',function(e){
+ var a=e.target.closest('[data-sub]'); if(!a)return;
+ opened[a.dataset.sub]=true;
+ setTimeout(render,50);
+});
+function savePref(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function loadPref(k){try{return localStorage.getItem(k)}catch(e){return null}}
+var SLOTS=[
+ ['07:00',{hant:'科技台精讀',hans:'科技台精读',en:'Tech exam course'}],
+ ['08:00',{hant:'AI科技三分鐘・隔夜快訊',hans:'AI科技三分钟・隔夜快讯',en:'AI Tech 3 Min · Overnight'}],
+ ['08:05',{hant:'新聞台・早新聞',hans:'新闻台・早新闻',en:'News · Morning'}],
+ ['13:00',{hant:'AI科技三分鐘・安全實用',hans:'AI科技三分钟・安全实用',en:'AI Tech 3 Min · Safety'}],
+ ['13:22',{hant:'新聞台・午新聞',hans:'新闻台・午新闻',en:'News · Midday'}],
+ ['17:00',{hant:'科技台精讀',hans:'科技台精读',en:'Tech exam course'}],
+ ['19:30',{hant:'新聞台《環球縱橫》',hans:'新闻台《环球纵横》',en:'News · Global Focus'}],
+ ['20:00',{hant:'AI科技三分鐘・深度分析',hans:'AI科技三分钟・深度分析',en:'AI Tech 3 Min · Deep dive'}],
+ ['21:11',{hant:'新聞台・晚新聞',hans:'新闻台・晚新闻',en:'News · Evening'}]
+];
+function renderExtras(u){
+ var rec=document.getElementById('rec');
+ if(cat!=='all'&&u['rec_'+cat]){rec.textContent=u['rec_'+cat];rec.className='rec show';}
+ else{rec.textContent='';rec.className='rec';}
+ var now=new Date(),mins=now.getHours()*60+now.getMinutes(),nextIdx=0;
+ for(var i=0;i<SLOTS.length;i++){var p=SLOTS[i][0].split(':');if((+p[0])*60+(+p[1])>mins){nextIdx=i;break;} if(i===SLOTS.length-1)nextIdx=0;}
+ document.getElementById('todayGrid').innerHTML=SLOTS.map(function(sl,i){
+   return '<div class="slot'+(i===nextIdx?' next':'')+'"><span class="tm">'+sl[0]+'</span> <span class="nx">'+u.next+'</span><div class="nm">'+esc(sl[1][lang])+'</div></div>';
+ }).join('');
+ var pageUrl='https://matthewksc1219.github.io/channel-guide-hk/';
+ var txt=encodeURIComponent(u.shareText+' '+pageUrl);
+ document.getElementById('sh-wa').href='https://wa.me/?text='+txt;
+ document.getElementById('sh-fb').href='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(pageUrl);
+ document.getElementById('sh-th').href='https://www.threads.net/intent/post?text='+txt;
+ document.getElementById('sh-copy-label').textContent=u.copyLink;
+}
+function toast(msg){var t=document.getElementById('toast');t.textContent=msg;t.className='toast show';setTimeout(function(){t.className='toast'},2200);}
+var PAGE_URL='https://matthewksc1219.github.io/channel-guide-hk/';
+function copyPageLink(){
+ var u=UI[lang];
+ function done(){toast(u.copied);}
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(PAGE_URL).then(done).catch(function(){fallbackCopy();});}
+ else fallbackCopy();
+ function fallbackCopy(){var ta=document.createElement('textarea');ta.value=PAGE_URL;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done();}catch(e){}document.body.removeChild(ta);}
+}
+document.getElementById('sh-copy').addEventListener('click',copyPageLink);
+document.getElementById('shareBtn').addEventListener('click',function(){
+ var u=UI[lang];
+ if(navigator.share){navigator.share({title:u.title,text:u.shareText,url:PAGE_URL}).catch(function(){});}
+ else copyPageLink();
+});
+function setMode(m){
+ document.body.setAttribute('data-mode',m);
+ document.querySelectorAll('[data-mode]').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.mode===m?'true':'false')});
+}
+document.querySelectorAll('[data-mode]').forEach(function(b){b.addEventListener('click',function(){setMode(b.dataset.mode)})});
+function goTo(id){
+ if(id==='sec-sub')document.body.classList.add('sub-open');
+ var el=id==='top'?document.body:document.getElementById(id);
+ if(el)el.scrollIntoView({behavior:'smooth',block:'start'});
+ document.querySelectorAll('[data-nav]').forEach(function(x){x.setAttribute('aria-current',x.dataset.nav===id?'true':'false')});
+}
+document.getElementById('bottomnav').addEventListener('click',function(e){
+ var b=e.target.closest('[data-nav]');if(!b)return;goTo(b.dataset.nav);
+});
+(function initPrefs(){
+ var l=loadPref('cg-lang');if(l&&UI[l]){lang=l;document.querySelectorAll('[data-lang]').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.lang===l?'true':'false')});}
+ var f=loadPref('cg-fs');if(f){document.documentElement.style.setProperty('--fs',f+'px');document.querySelectorAll('[data-fs]').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.fs===f?'true':'false')});}
+ setMode('general');
+})();
+
+render();
+</script>
+</body>
+</html>
